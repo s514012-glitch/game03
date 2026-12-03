@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f3eee5" />
+  <title>木木疊疊樂</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <p class="eyebrow">A LITTLE WOODEN CHALLENGE</p>
+        <h1>木木疊疊樂</h1>
+        <p class="subtitle">手穩一點，慢慢抽，看看你能疊多高。</p>
+      </div>
+      <span class="badge">單人挑戰 · 觸控可玩</span>
+    </header>
+
+    <section class="layout" aria-label="疊疊樂遊戲">
+      <div class="stage">
+        <span class="canvas-hint">點一下木塊來選取</span>
+        <canvas id="game" aria-label="疊疊樂木塔遊戲畫面"></canvas>
+      </div>
+      <aside class="panel">
+        <h2 class="panel-title">遊戲狀態</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat-label">成功回合</span><strong class="stat-value" id="moves">0</strong><span class="stat-unit">回合</span></div>
+          <div class="stat"><span class="stat-label">目前高度</span><strong class="stat-value" id="height">18</strong><span class="stat-unit">層</span></div>
+        </div>
+        <div class="risk-head"><span class="risk-label">木塔穩定度</span><span class="risk-name" id="riskName">很穩</span></div>
+        <div class="meter" aria-label="倒塔風險"><div class="meter-fill" id="riskFill"></div></div>
+        <div class="message" id="message" role="status">先點選塔身中段的木塊。<strong>最上方三層不能抽。</strong></div>
+        <div class="actions">
+          <button class="primary" id="pullButton" disabled>抽出選取木塊</button>
+          <button class="primary" id="placeButton" hidden>放到塔頂</button>
+          <button class="secondary" id="resetButton">重新開始</button>
+        </div>
+        <div class="rule">
+          <p class="rule-title">怎麼玩</p>
+          <ol>
+            <li>點選最上方三層以外的木塊。</li>
+            <li>按「抽出」，再把木塊放到塔頂。</li>
+            <li>盡量疊高，木塔倒下就結束挑戰。</li>
+          </ol>
+        </div>
+      </aside>
+    </section>
+    <footer><span>建議慢慢來，木頭不趕時間。</span><span>可以用滑鼠或手指操作</span></footer>
+  </main>
+
+    <script src="assets/js/game.js" defer></script>
+</body>
+</html>
